@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Testing
+coverage/
+*.pyc
+__pycache__/
+.pytest_cache/
+*.egg-info/
+
+# Production
+dist/
+build/
+.next/
+out/
+
+# Environment
+.env
+.env.local
+.env*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Outputs
+outputs/
+*.png
+*.skin
+
+# Logs
+*.log
+logs/
+
+# Python
+venv/
+env/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
